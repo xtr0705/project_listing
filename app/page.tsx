@@ -1,8 +1,8 @@
 import PostCard from "@/components/post-card";
 import { getPosts } from "@/lib/posts";
 
-export default function Home() {
-  const posts = getPosts();
+export default async function Home() {
+  const posts = await getPosts();
 
   return (
     <main className="page-shell">

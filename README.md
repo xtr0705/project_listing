@@ -25,5 +25,6 @@ types/
   post.ts               Post type
 ```
 
-Add or edit blog entries in `lib/posts.ts`. Each post's `slug` is used in its
-URL at `/blog/[slug]`.
+Posts are fetched from JSONPlaceholder in `lib/posts.ts` using native `fetch`.
+The API response is cleaned into the application's `Post` type, and each post's
+generated `slug` is used in its URL at `/blog/[slug]`.
